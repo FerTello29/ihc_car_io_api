@@ -1,7 +1,7 @@
 // =========================
 // Config / Catálogo
 // =========================
-const API_BASE = "http://127.0.0.1:5500/api";
+const API_BASE = "http://52.4.243.39:5500/api";
 const CATALOGO = {
   1:"Adelante", 2:"Atrás", 3:"Detener",
   4:"Vuelta adelante derecha", 5:"Vuelta adelante izquierda",
@@ -354,3 +354,4 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 });
+
